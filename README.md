@@ -71,8 +71,6 @@ PairPlay only collects the data necessary to provide the app’s features:
 ## Account & Data Deletion
 
 You can request deletion of your account and associated data:
-
-- Delete your account using: [https://deleteuseraccount-lowwgmb4ka-uc.a.run.app](https://deleteuseraccount-lowwgmb4ka-uc.a.run.app)  
 - Your account will be removed from **Auth0** and all associated data will be deleted from Firebase.  
 
 ---
